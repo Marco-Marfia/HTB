@@ -1,0 +1,90 @@
+Nov  6 06:14:16 localhost syslog.info syslogd started: BusyBox v1.37.0
+Nov  6 06:14:16 localhost daemon.info init: starting pid 3604, tty '': '/sbin/openrc default'
+Nov  6 06:14:16 localhost daemon.info init: starting pid 3625, tty '/dev/tty1': '/sbin/getty 38400 tty1'
+Nov  6 06:14:16 localhost daemon.info init: starting pid 3626, tty '/dev/tty2': '/sbin/getty 38400 tty2'
+Nov  6 06:14:16 localhost daemon.info init: starting pid 3630, tty '/dev/tty3': '/sbin/getty 38400 tty3'
+Nov  6 06:14:16 localhost daemon.info init: starting pid 3634, tty '/dev/tty4': '/sbin/getty 38400 tty4'
+Nov  6 06:14:16 localhost daemon.info init: starting pid 3638, tty '/dev/tty5': '/sbin/getty 38400 tty5'
+Nov  6 06:14:16 localhost daemon.info init: starting pid 3642, tty '/dev/tty6': '/sbin/getty 38400 tty6'
+Nov  6 06:14:40 localhost auth.info login[3646]: root login on 'tty1'
+Nov  6 06:15:22 localhost daemon.debug start-stop-daemon[3783]: Will stop /sbin/syslogd
+Nov  6 06:15:22 localhost syslog.info syslogd exiting
+Nov  6 06:15:22 dev-jumpbox syslog.info syslogd started: BusyBox v1.37.0
+Nov  6 06:15:46 dev-jumpbox auth.info passwd: password for root changed by root
+Nov  6 06:15:59 dev-jumpbox cron.info crond[4117]: crond (busybox 1.37.0) started, log level 8
+Nov  6 06:16:49 dev-jumpbox auth.info sshd[4336]: Server listening on 0.0.0.0 port 22.
+Nov  6 06:16:49 dev-jumpbox auth.info sshd[4336]: Server listening on :: port 22.
+Nov  6 06:20:17 dev-jumpbox daemon.debug start-stop-daemon[4443]: Will stop /usr/sbin/sshd
+Nov  6 06:20:17 dev-jumpbox daemon.debug start-stop-daemon[4443]: Will stop PID 4336
+Nov  6 06:20:17 dev-jumpbox daemon.debug start-stop-daemon[4443]: Sending signal 15 to PID 4336
+Nov  6 06:20:17 dev-jumpbox auth.info sshd[4336]: Received signal 15; terminating.
+Nov  6 06:20:17 dev-jumpbox auth.info sshd[4466]: Server listening on 0.0.0.0 port 22.
+Nov  6 06:20:17 dev-jumpbox auth.info sshd[4466]: Server listening on :: port 22.
+Nov  6 06:22:59 dev-jumpbox daemon.debug start-stop-daemon[4496]: Will stop /usr/sbin/sshd
+Nov  6 06:22:59 dev-jumpbox daemon.debug start-stop-daemon[4496]: Will stop PID 4466
+Nov  6 06:22:59 dev-jumpbox daemon.debug start-stop-daemon[4496]: Sending signal 15 to PID 4466
+Nov  6 06:22:59 dev-jumpbox auth.info sshd[4466]: Received signal 15; terminating.
+Nov  6 06:22:59 dev-jumpbox auth.info sshd[4519]: Server listening on 0.0.0.0 port 22.
+Nov  6 06:22:59 dev-jumpbox auth.info sshd[4519]: Server listening on :: port 22.
+Nov  6 06:30:00 dev-jumpbox cron.info crond[4117]: USER root pid 4532 cmd run-parts /etc/periodic/15min
+Nov  6 06:35:14 dev-jumpbox auth.info sshd-session[4551]: Connection closed by 192.168.72.131 port 55562 [preauth]
+Nov  6 06:39:21 dev-jumpbox auth.info sshd-session[4562]: Connection closed by 192.168.72.131 port 47446 [preauth]
+Nov  6 06:40:19 dev-jumpbox auth.info passwd: password for root changed by root
+Nov  6 06:41:54 dev-jumpbox daemon.debug start-stop-daemon[4585]: Will stop /usr/sbin/sshd
+Nov  6 06:41:54 dev-jumpbox daemon.debug start-stop-daemon[4585]: Will stop PID 4519
+Nov  6 06:41:54 dev-jumpbox daemon.debug start-stop-daemon[4585]: Sending signal 15 to PID 4519
+Nov  6 06:41:54 dev-jumpbox auth.info sshd[4519]: Received signal 15; terminating.
+Nov  6 06:41:54 dev-jumpbox auth.info sshd[4608]: Server listening on 0.0.0.0 port 22.
+Nov  6 06:41:54 dev-jumpbox auth.info sshd[4608]: Server listening on :: port 22.
+Nov  6 06:42:05 dev-jumpbox auth.info sshd-session[4615]: Connection closed by 192.168.72.131 port 42654 [preauth]
+Nov  6 06:43:00 dev-jumpbox auth.info sshd-session[4617]: Failed password for root from 192.168.72.131 port 53492 ssh2
+Nov  6 06:43:05 dev-jumpbox auth.info sshd-session[4617]: Accepted password for root from 192.168.72.131 port 53492 ssh2
+Nov  6 06:45:00 dev-jumpbox cron.info crond[4117]: USER root pid 4627 cmd run-parts /etc/periodic/15min
+Nov  6 07:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4639 cmd run-parts /etc/periodic/15min
+Nov  6 07:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4640 cmd run-parts /etc/periodic/hourly
+Nov  6 07:15:00 dev-jumpbox cron.info crond[4117]: USER root pid 4651 cmd run-parts /etc/periodic/15min
+Nov  6 07:30:00 dev-jumpbox cron.info crond[4117]: USER root pid 4664 cmd run-parts /etc/periodic/15min
+Nov  6 07:45:00 dev-jumpbox cron.info crond[4117]: USER root pid 4676 cmd run-parts /etc/periodic/15min
+Nov  6 08:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4687 cmd run-parts /etc/periodic/15min
+Nov  6 08:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4688 cmd run-parts /etc/periodic/hourly
+Nov  6 08:15:00 dev-jumpbox cron.info crond[4117]: USER root pid 4700 cmd run-parts /etc/periodic/15min
+Nov  6 08:30:00 dev-jumpbox cron.info crond[4117]: USER root pid 4711 cmd run-parts /etc/periodic/15min
+Nov  6 08:45:00 dev-jumpbox cron.info crond[4117]: USER root pid 4722 cmd run-parts /etc/periodic/15min
+Nov  6 09:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4733 cmd run-parts /etc/periodic/15min
+Nov  6 09:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4734 cmd run-parts /etc/periodic/hourly
+Nov  6 09:15:00 dev-jumpbox cron.info crond[4117]: USER root pid 4745 cmd run-parts /etc/periodic/15min
+Nov  6 09:30:00 dev-jumpbox cron.info crond[4117]: USER root pid 4757 cmd run-parts /etc/periodic/15min
+Nov  6 09:45:00 dev-jumpbox cron.info crond[4117]: USER root pid 4768 cmd run-parts /etc/periodic/15min
+Nov  6 10:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4779 cmd run-parts /etc/periodic/15min
+Nov  6 10:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4780 cmd run-parts /etc/periodic/hourly
+Nov  6 10:15:00 dev-jumpbox cron.info crond[4117]: USER root pid 4791 cmd run-parts /etc/periodic/15min
+Nov  6 10:30:00 dev-jumpbox cron.info crond[4117]: USER root pid 4802 cmd run-parts /etc/periodic/15min
+Nov  6 10:45:00 dev-jumpbox cron.info crond[4117]: USER root pid 4813 cmd run-parts /etc/periodic/15min
+Nov  6 11:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4824 cmd run-parts /etc/periodic/15min
+Nov  6 11:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 4825 cmd run-parts /etc/periodic/hourly
+Nov  6 11:15:00 dev-jumpbox cron.info crond[4117]: USER root pid 4836 cmd run-parts /etc/periodic/15min
+Nov  6 11:27:05 dev-jumpbox auth.info sshd-session[4852]: Failed password for adminsvc from 192.168.72.1 port 61351 ssh2
+Nov  6 11:27:08 dev-jumpbox auth.info sshd-session[4852]: Accepted password for adminsvc from 192.168.72.1 port 61351 ssh2
+Nov  6 11:30:00 dev-jumpbox cron.info crond[4117]: USER root pid 4857 cmd run-parts /etc/periodic/15min
+Nov  6 11:34:56 dev-jumpbox auth.info sshd-session[4619]: Received disconnect from 192.168.72.131 port 53492:11: disconnected by user
+Nov  6 11:34:56 dev-jumpbox auth.info sshd-session[4619]: Disconnected from user root 192.168.72.131 port 53492
+Nov  6 11:45:00 dev-jumpbox cron.info crond[4117]: USER root pid 5384 cmd run-parts /etc/periodic/15min
+Nov  6 12:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 5395 cmd run-parts /etc/periodic/15min
+Nov  6 12:00:00 dev-jumpbox cron.info crond[4117]: USER root pid 5396 cmd run-parts /etc/periodic/hourly
+Nov  6 12:03:29 dev-jumpbox auth.info sshd-session[5407]: Accepted password for root from 192.168.72.131 port 43238 ssh2
+Nov  6 12:15:00 dev-jumpbox cron.info crond[4117]: USER root pid 5412 cmd run-parts /etc/periodic/15min
+Nov  6 12:20:02 dev-jumpbox auth.info sshd-session[4854]: Received disconnect from 192.168.72.1 port 61351:11: disconnected by user
+Nov  6 12:20:02 dev-jumpbox auth.info sshd-session[4854]: Disconnected from user adminsvc 192.168.72.1 port 61351
+Nov  6 12:25:09 dev-jumpbox auth.info sshd-session[5423]: Connection closed by authenticating user root 192.168.72.131 port 33800 [preauth]
+Nov  6 12:25:43 dev-jumpbox auth.info sshd-session[5425]: Accepted password for root from 192.168.72.131 port 47692 ssh2
+Nov  6 12:25:48 dev-jumpbox auth.err internal-sftp[5428]: error: process_write: write "/root/alpine/root/.cache/vmware/Nov  6 12:27:45 dev-jumpbox auth.info sshd-session[5432]: Accepted password for root from 192.168.72.131 port 44638 ssh2
+Nov  6 12:27:45 dev-jumpbox auth.info sshd-session[5434]: Received disconnect from 192.168.72.131 port 44638:11: disconnected by user
+Nov  6 12:27:45 dev-jumpbox auth.info sshd-session[5434]: Disconnected from user root 192.168.72.131 port 44638
+Nov  6 12:28:03 dev-jumpbox auth.info sshd-session[5436]: Failed password for root from 192.168.72.131 port 44468 ssh2
+Nov  6 12:28:06 dev-jumpbox auth.info sshd-session[5436]: Accepted password for root from 192.168.72.131 port 44468 ssh2
+Nov  6 12:28:06 dev-jumpbox auth.info sshd-session[5438]: Received disconnect from 192.168.72.131 port 44468:11: disconnected by user
+Nov  6 12:28:06 dev-jumpbox auth.info sshd-session[5438]: Disconnected from user root 192.168.72.131 port 44468
+Nov  6 12:28:18 dev-jumpbox auth.info sshd-session[5440]: Accepted password for root from 192.168.72.131 port 36718 ssh2
+Nov  6 12:28:18 dev-jumpbox auth.info sshd-session[5442]: Received disconnect from 192.168.72.131 port 36718:11: disconnected by user
+Nov  6 12:28:18 dev-jumpbox auth.info sshd-session[5442]: Disconnected from user root 192.168.72.131 port 36718
+Nov  6 12:28:40 dev-jumpbox auth.info sshd-session[5444]: Accepted password for root from 192.168.72.131 port 47002 ssh2

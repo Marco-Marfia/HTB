@@ -1,0 +1,6 @@
+exec=/usr/sbin/crond
+argv_0=/usr/sbin/crond
+argv_1=-c
+argv_2=/etc/crontabs
+argv_3=-f
+pidfile=/run/crond.pid

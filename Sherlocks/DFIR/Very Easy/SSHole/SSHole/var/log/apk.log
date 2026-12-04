@@ -1,0 +1,45 @@
+
+Running `apk add --root /sysroot --repository /media/cdrom/apks --initramfs-diskless-boot --progress --no-network --quiet --clean-protected alpine-base openssl` at 2026-11-06 06:14:11
+apk-tools 3.0.8-r0, compiled for x86_64.
+
+Running `apk add --quiet --virtual .setup-keymap-deps kbd-bkeymaps` at 2026-11-06 06:15:03
+apk-tools 3.0.8-r0, compiled for x86_64.
+
+Running `apk del --quiet --no-progress .setup-keymap-deps` at 2026-11-06 06:15:05
+apk-tools 3.0.8-r0, compiled for x86_64.
+
+Running `apk add --quiet busybox-mdev-openrc` at 2026-11-06 06:15:22
+apk-tools 3.0.8-r0, compiled for x86_64.
+
+Running `apk add --no-progress --quiet --force --virtual .setup-timezone tzdata` at 2026-11-06 06:15:46
+apk-tools 3.0.8-r0, compiled for x86_64.
+
+Running `apk del --no-progress --quiet .setup-timezone` at 2026-11-06 06:15:59
+apk-tools 3.0.8-r0, compiled for x86_64.
+
+Running `apk add doas` at 2026-11-06 06:16:47
+apk-tools 3.0.8-r0, compiled for x86_64.
+(1/1) Installing doas (6.8.2-r8)
+Executing busybox-1.37.0-r31.trigger
+OK: 10.5 MiB in 29 packages
+
+Running `apk add --quiet openssh` at 2026-11-06 06:16:49
+apk-tools 3.0.8-r0, compiled for x86_64.
+
+Running `apk add --quiet sfdisk e2fsprogs e2fsprogs e2fsprogs syslinux` at 2026-11-06 06:16:54
+apk-tools 3.0.8-r0, compiled for x86_64.
+ERROR: unable to select packages:
+  syslinux (no such package):
+    required by: world[syslinux]
+
+Running `apk add python3` at 2026-11-06 06:25:26
+apk-tools 3.0.8-r0, compiled for x86_64.
+ERROR: unable to select packages:
+  python3 (no such package):
+    required by: world[python3]
+
+Running `apk add python` at 2026-11-06 06:25:32
+apk-tools 3.0.8-r0, compiled for x86_64.
+ERROR: unable to select packages:
+  python (no such package):
+    required by: world[python]

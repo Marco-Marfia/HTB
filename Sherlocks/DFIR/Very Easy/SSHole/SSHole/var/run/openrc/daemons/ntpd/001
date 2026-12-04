@@ -1,0 +1,7 @@
+exec=/usr/sbin/ntpd
+argv_0=/usr/sbin/ntpd
+argv_1=-N
+argv_2=-p
+argv_3=pool.ntp.org
+argv_4=-n
+pidfile=/run/ntpd.pid
